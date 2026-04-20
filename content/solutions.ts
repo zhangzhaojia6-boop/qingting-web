@@ -1,0 +1,40 @@
+import type { Solution } from "../types/content";
+
+export const solutions: Solution[] = [
+  {
+    slug: "sales-automation",
+    titleZh: "销售自动化",
+    titleEn: "Sales Automation",
+    summary: "缩短线索跟进时间，减少漏单，让销售流程更稳定可复制。",
+    painPoints: ["线索分配慢", "跟进动作不一致", "CRM 数据回填滞后"],
+    outcomes: ["缩短首次响应时间", "减少漏单", "提升跟进转化率"],
+    capabilities: ["线索路由", "跟进提醒", "会话摘要", "商机阶段更新"],
+    integrations: ["CRM", "企业微信", "邮件系统"],
+    ctaLabel: "预约销售流程诊断",
+    featured: true,
+  },
+  {
+    slug: "customer-service-ops",
+    titleZh: "客服自动化",
+    titleEn: "Customer Service Automation",
+    summary: "把重复客服工作交给 AI 与流程引擎，人机协同处理复杂问题。",
+    painPoints: ["重复问题高频出现", "工单升级混乱", "SLA 执行不稳定"],
+    outcomes: ["提升响应速度", "降低人工重复劳动", "稳定服务体验"],
+    capabilities: ["知识库问答", "工单分类", "优先级判断", "人工接管"],
+    integrations: ["客服系统", "知识库", "工单平台"],
+    ctaLabel: "咨询客服自动化方案",
+    featured: true,
+  },
+  {
+    slug: "management-dashboard",
+    titleZh: "管理驾驶舱",
+    titleEn: "Management Dashboard",
+    summary: "把跨系统数据汇总为可读、可追踪、可行动的管理视图。",
+    painPoints: ["报表人工整理重", "口径不一致", "异常发现滞后"],
+    outcomes: ["加快决策节奏", "减少人工汇总", "提升管理透明度"],
+    capabilities: ["数据汇总", "异常预警", "日报生成", "行动项跟踪"],
+    integrations: ["BI 平台", "ERP", "业务系统"],
+    ctaLabel: "查看管理场景蓝图",
+    featured: false,
+  },
+];
