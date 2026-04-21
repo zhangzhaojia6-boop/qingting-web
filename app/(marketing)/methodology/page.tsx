@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 
+import { BrandWordmark } from "@/components/branding/brand-wordmark";
 import { MethodologyTimeline } from "@/components/sections/methodology-timeline";
 import { Button } from "@/components/ui/button";
 import { methodologyArtifacts, methodologySteps } from "@/content/methodology";
@@ -17,25 +18,38 @@ export default function MethodologyPage() {
   return (
     <>
       <Section className="pb-12 md:pb-16">
-        <div className="grid gap-12 lg:grid-cols-[minmax(0,1.05fr)_340px] lg:items-end">
-          <div className="max-w-5xl space-y-6">
-            <p className="text-xs font-semibold uppercase tracking-[0.28em] text-[var(--accent)]">
+        <div className="methodology-stage">
+          <div className="methodology-stage__copy">
+            <BrandWordmark size="md" subtitle="DELIVERY SYSTEM" />
+            <p className="mt-8 text-xs font-semibold uppercase tracking-[0.28em] text-[var(--accent)]">
               Methodology
             </p>
-            <h1 className="text-5xl font-semibold tracking-[-0.04em] text-white md:text-7xl">
+            <h1 className="mt-4 text-5xl font-semibold tracking-[-0.04em] text-white md:text-7xl">
               Audit → Map → Automate → Govern → Scale
             </h1>
-            <p className="max-w-3xl text-lg leading-8 text-white/72 md:text-xl">
+            <p className="mt-6 max-w-3xl text-lg leading-8 text-white/72 md:text-xl">
               方法论不是为了看起来专业，而是为了让一个流程从试点走到规模化时，仍然可控、可追踪、可复制。
             </p>
           </div>
-          <div className="space-y-4 border-t border-white/10 pt-5 lg:pt-8">
+          <div className="methodology-stage__signal">
             <p className="text-xs font-medium uppercase tracking-[0.28em] text-white/42">
               What This Page Proves
             </p>
             <p className="text-sm leading-7 text-white/66">
               我们不是接一个项目做一个演示，而是在交付前就定义流程边界、系统关系、治理要求和扩展方式。
             </p>
+            <div className="methodology-stage__rail">
+              <span>Inputs</span>
+              <strong>业务流程 / 系统关系 / 风险边界</strong>
+            </div>
+            <div className="methodology-stage__rail">
+              <span>Controls</span>
+              <strong>日志 / 审批 / 人机协同 / 权限</strong>
+            </div>
+            <div className="methodology-stage__rail">
+              <span>Scale</span>
+              <strong>从试点到规模化复制的标准交付路径</strong>
+            </div>
           </div>
         </div>
       </Section>

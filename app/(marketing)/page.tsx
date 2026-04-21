@@ -1,7 +1,9 @@
+import { BrandWordmark } from "@/components/branding/brand-wordmark";
 import { getFeaturedCaseStudies } from "@/lib/content/case-studies";
 import { getFeaturedSolutions } from "@/lib/content/solutions";
 import { homeFaqs, homeMetrics, homePainPoints } from "@/content/home";
 import { methodologySteps } from "@/content/methodology";
+import { HeroFlowVisual } from "@/components/sections/hero-flow-visual";
 import { siteSettings } from "@/content/site";
 import { SeoJsonLd } from "@/components/layout/seo-json-ld";
 import { Badge } from "@/components/ui/badge";
@@ -26,36 +28,37 @@ export default function HomePage() {
     <>
       <SeoJsonLd id="home-organization-jsonld" data={organizationJsonLd} />
       <SeoJsonLd id="home-faq-jsonld" data={faqJsonLd} />
-      <Section>
-        <Card className="overflow-hidden px-6 py-10 md:px-10 md:py-14">
-          <Badge>Enterprise AI Automation</Badge>
-        <div className="mt-6 grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
-          <div className="space-y-6">
-            <h1 className="max-w-4xl text-5xl font-semibold tracking-tight text-white md:text-7xl">
-              {siteSettings.taglines.zh}
-            </h1>
-            <p className="max-w-2xl text-lg leading-8 text-white/72 md:text-xl">
-              为销售、客服、运营、财务与管理层构建可上线的 AI 自动化系统，从试点到规模化落地。
-            </p>
-            <div className="flex flex-col gap-4 sm:flex-row">
-              <Button href={siteSettings.primaryCta.href}>{siteSettings.primaryCta.labelZh}</Button>
-              <Button href={siteSettings.secondaryCta.href} variant="secondary">
-                {siteSettings.secondaryCta.labelZh}
-              </Button>
+      <section className="pb-18 pt-10 md:pb-24 md:pt-14">
+        <div className="content-shell">
+          <div className="hero-stage">
+            <div className="hero-stage__copy">
+              <Badge>Enterprise AI Automation</Badge>
+              <BrandWordmark className="mt-8" size="lg" subtitle="AI WORKFLOW SYSTEMS" />
+              <h1 className="hero-stage__title">{siteSettings.taglines.zh}</h1>
+              <p className="hero-stage__description">
+                为销售、客服、运营、财务与管理层构建可上线的 AI 自动化系统，从试点到规模化落地。
+              </p>
+              <div className="flex flex-col gap-4 sm:flex-row">
+                <Button href={siteSettings.primaryCta.href}>{siteSettings.primaryCta.labelZh}</Button>
+                <Button href={siteSettings.secondaryCta.href} variant="secondary">
+                  {siteSettings.secondaryCta.labelZh}
+                </Button>
+              </div>
+              <div className="hero-stage__rails">
+                {featuredSolutions.map((item) => (
+                  <div key={item.slug} className="hero-stage__rail">
+                    <p className="hero-stage__rail-title">{item.titleZh}</p>
+                    <p className="hero-stage__rail-copy">{item.summary}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div className="hero-stage__visual">
+              <HeroFlowVisual />
             </div>
           </div>
-          <div className="grid gap-4 md:grid-cols-2">
-            {featuredSolutions.map((item) => (
-              <div key={item.slug} className="rounded-3xl border border-white/12 bg-white/4 p-5">
-                <div className="accent-line" />
-                <p className="mt-4 text-base font-medium text-white/88">{item.titleZh}</p>
-                <p className="mt-2 text-sm leading-7 text-white/60">{item.summary}</p>
-              </div>
-            ))}
-          </div>
         </div>
-        </Card>
-      </Section>
+      </section>
 
       <Section className="pt-0">
         <div className="mb-8 max-w-2xl space-y-3">

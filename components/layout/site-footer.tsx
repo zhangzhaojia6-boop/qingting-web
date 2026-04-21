@@ -1,4 +1,5 @@
 import { footerNavigation } from "@/content/navigation";
+import { BrandWordmark } from "@/components/branding/brand-wordmark";
 import { siteSettings } from "@/content/site";
 
 export function SiteFooter() {
@@ -6,7 +7,8 @@ export function SiteFooter() {
     <footer className="border-t border-white/10 py-10 text-sm text-white/60">
       <div className="content-shell flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
         <div className="space-y-2">
-          <p className="text-base font-semibold text-white/90">{siteSettings.legalName}</p>
+          <BrandWordmark size="sm" subtitle="QINGTING NETWORK" />
+          <p className="text-sm text-white/72">{siteSettings.legalName}</p>
           <p>企业 AI 自动化与 Agent 工作流服务商</p>
         </div>
         <div className="flex flex-wrap gap-4">

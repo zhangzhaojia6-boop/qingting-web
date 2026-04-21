@@ -1,7 +1,6 @@
 import type { Solution } from "@/types/content";
 
 import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
 
 type SolutionGridProps = {
   items: Solution[];
@@ -11,23 +10,27 @@ export function SolutionGrid({ items }: SolutionGridProps) {
   return (
     <div className="grid gap-6 lg:grid-cols-2">
       {items.map((item) => (
-        <Card key={item.slug} className="flex h-full flex-col p-6">
-          <p className="text-sm font-medium text-[var(--accent)]">{item.titleZh}</p>
-          <h2 className="mt-4 text-2xl font-semibold text-white">{item.titleEn}</h2>
-          <p className="mt-4 text-sm leading-7 text-white/68">{item.summary}</p>
-          <ul className="mt-6 space-y-2 text-sm text-white/74">
+        <article key={item.slug} className="solution-shell">
+          <div className="solution-shell__top">
+            <p className="solution-shell__eyebrow">{item.titleZh}</p>
+          </div>
+          <h2 className="solution-shell__title">{item.titleEn}</h2>
+          <p className="solution-shell__summary">{item.summary}</p>
+          <ul className="solution-shell__list">
             {item.outcomes.map((outcome) => (
-              <li key={outcome}>• {outcome}</li>
+              <li key={outcome}>
+                <span className="solution-shell__bullet" />
+                <span>{outcome}</span>
+              </li>
             ))}
           </ul>
-          <div className="mt-6 pt-2">
+          <div className="solution-shell__footer">
             <Button href={`/solutions/${item.slug}`} variant="secondary">
               了解更多
             </Button>
           </div>
-        </Card>
+        </article>
       ))}
     </div>
   );
 }
-

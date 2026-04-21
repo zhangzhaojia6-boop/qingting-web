@@ -7,7 +7,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "test": "node tests/bootstrap.test.mjs && tsx tests/content/slug-lookups.test.ts && tsx tests/content/site-structure.test.ts && tsx tests/content/company-pages.test.ts && tsx tests/seo/metadata.test.ts && tsx tests/seo/routes.test.ts && tsx tests/forms/validation.test.ts"
+    "test": "node tests/bootstrap.test.mjs && tsx tests/content/slug-lookups.test.ts && tsx tests/content/site-structure.test.ts && tsx tests/content/company-pages.test.ts && tsx tests/seo/metadata.test.ts && tsx tests/seo/routes.test.ts && tsx tests/forms/validation.test.ts && node tests/branding/brand-hero-structure.test.mjs"
   },
   "dependencies": {
     "next": "15.5.2",

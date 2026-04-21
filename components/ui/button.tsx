@@ -10,11 +10,9 @@ type ButtonProps = {
 };
 
 const variantClasses: Record<ButtonVariant, string> = {
-  primary:
-    "bg-white text-black hover:-translate-y-0.5 hover:bg-white/90 border border-white/15",
-  secondary:
-    "border border-white/15 bg-white/5 text-white/90 hover:border-white/25 hover:bg-white/8",
-  ghost: "text-white/72 hover:text-white",
+  primary: "button-shell button-shell--primary",
+  secondary: "button-shell button-shell--secondary",
+  ghost: "button-shell button-shell--ghost",
 };
 
 export function Button({
@@ -24,7 +22,7 @@ export function Button({
   className = "",
 }: ButtonProps) {
   const classes = [
-    "inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-medium transition-all",
+    "inline-flex items-center justify-center",
     variantClasses[variant],
     className,
   ]
@@ -33,8 +31,8 @@ export function Button({
 
   return (
     <a href={href} className={classes}>
-      {children}
+      <span>{children}</span>
+      {variant === "ghost" ? null : <span className="button-shell__arrow">↗</span>}
     </a>
   );
 }
-

@@ -2,10 +2,12 @@
 node_modules/
 .vercel/
 .runtime/
+.omx/
 .superpowers/
 coverage/
 dist/
 *.log
+*.tsbuildinfo
 .DS_Store
 .env.local
 .env.*.local

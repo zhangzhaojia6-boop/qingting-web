@@ -1,5 +1,3 @@
-import { Card } from "@/components/ui/card";
-
 type Metric = {
   value: string;
   label: string;
@@ -12,13 +10,13 @@ type MetricGridProps = {
 export function MetricGrid({ items }: MetricGridProps) {
   return (
     <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
-      {items.map((item) => (
-        <Card key={item.label} className="p-6">
-          <p className="text-4xl font-semibold tracking-tight text-white">{item.value}</p>
-          <p className="mt-3 text-sm leading-7 text-white/64">{item.label}</p>
-        </Card>
+      {items.map((item, index) => (
+        <div key={item.label} className="metric-band">
+          <span className="metric-band__index">{String(index + 1).padStart(2, "0")}</span>
+          <p className="metric-band__value">{item.value}</p>
+          <p className="metric-band__label">{item.label}</p>
+        </div>
       ))}
     </div>
   );
 }
-
