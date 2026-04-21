@@ -1,4 +1,5 @@
 .next/
+.worktrees/
 node_modules/
 .vercel/
 .runtime/
@@ -6,6 +7,7 @@ node_modules/
 .superpowers/
 coverage/
 dist/
+.tmp-testdist*/
 *.log
 *.tsbuildinfo
 .DS_Store
