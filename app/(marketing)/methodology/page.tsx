@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 import { BrandWordmark } from "@/components/branding/brand-wordmark";
-import { MethodologyTimeline } from "@/components/sections/methodology-timeline";
+import { MethodologyFlowBoard } from "@/components/sections/methodology-flow-board";
 import { Button } from "@/components/ui/button";
 import { methodologyArtifacts, methodologySteps } from "@/content/methodology";
 import { Card } from "@/components/ui/card";
@@ -27,16 +27,10 @@ export default function MethodologyPage() {
             <h1 className="mt-4 text-5xl font-semibold tracking-[-0.04em] text-white md:text-7xl">
               Audit → Map → Automate → Govern → Scale
             </h1>
-            <p className="mt-6 max-w-3xl text-lg leading-8 text-white/72 md:text-xl">
-              方法论不是为了看起来专业，而是为了让一个流程从试点走到规模化时，仍然可控、可追踪、可复制。
-            </p>
           </div>
           <div className="methodology-stage__signal">
             <p className="text-xs font-medium uppercase tracking-[0.28em] text-white/42">
               What This Page Proves
-            </p>
-            <p className="text-sm leading-7 text-white/66">
-              我们不是接一个项目做一个演示，而是在交付前就定义流程边界、系统关系、治理要求和扩展方式。
             </p>
             <div className="methodology-stage__rail">
               <span>Inputs</span>
@@ -55,7 +49,13 @@ export default function MethodologyPage() {
       </Section>
 
       <Section className="pt-0 pb-12 md:pb-16">
-        <MethodologyTimeline items={methodologySteps} variant="editorial" />
+        <div className="mb-8 max-w-2xl space-y-3">
+          <p className="text-xs font-semibold uppercase tracking-[0.28em] text-[var(--accent)]">Flow Board</p>
+          <h2 className="text-3xl font-semibold tracking-tight text-white md:text-4xl">
+            五个阶段串联为可复制的交付流程
+          </h2>
+        </div>
+        <MethodologyFlowBoard steps={methodologySteps} />
       </Section>
 
       <Section className="pt-0 pb-12 md:pb-16">
@@ -72,7 +72,6 @@ export default function MethodologyPage() {
             {methodologyArtifacts.map((item) => (
               <div key={item.label} className="border-t border-white/10 py-5">
                 <p className="text-lg font-medium text-white">{item.label}</p>
-                <p className="mt-3 max-w-3xl text-sm leading-7 text-white/68">{item.description}</p>
               </div>
             ))}
           </div>
@@ -89,9 +88,6 @@ export default function MethodologyPage() {
               <h2 className="text-3xl font-semibold tracking-tight text-white md:text-4xl">
                 先把第一个试点边界拆清楚
               </h2>
-              <p className="text-base leading-8 text-white/70 md:text-lg">
-                成熟的方法论并不意味着一开始做很多，而是先从一个 ROI 明确、可治理的流程开始。
-              </p>
             </div>
             <div className="flex flex-col gap-3 sm:flex-row">
               <Button href="/book">预约方法诊断</Button>

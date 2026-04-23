@@ -36,6 +36,7 @@ export type Industry = {
   slug: string;
   titleZh: string;
   titleEn: string;
+  iconKey: string;
   featured: boolean;
 };
 
@@ -54,6 +55,7 @@ export type Insight = {
   slug: string;
   titleZh: string;
   titleEn: string;
+  coverImage: string;
   publishedAt: string;
   tags: string[];
   featured: boolean;
