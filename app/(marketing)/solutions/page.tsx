@@ -20,8 +20,7 @@ export default function SolutionsPage() {
     <>
       <PageHero
         eyebrow="Solutions"
-        title="按业务结果组织的 AI 自动化解决方案"
-        description="围绕销售、客服、运营、财务和管理驾驶舱，展示可上线、可追踪、可治理的自动化能力。"
+        title="按问题-方案-结果-治理组织的 AI 自动化解决方案"
         actions={
           <>
             <Button href="/book">免费咨询</Button>
@@ -36,7 +35,6 @@ export default function SolutionsPage() {
       </section>
       <CtaBanner
         title="从一个 ROI 清晰的流程开始"
-        description="如果你已经知道最耗时、最重复、最影响交付的节点，我们可以先把试点边界和自动化蓝图拆出来。"
         primaryHref="/book"
         primaryLabel="预约流程诊断"
       />

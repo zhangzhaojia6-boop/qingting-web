@@ -12,10 +12,11 @@ export function SolutionGrid({ items }: SolutionGridProps) {
       {items.map((item) => (
         <article key={item.slug} className="solution-shell">
           <div className="solution-shell__top">
-            <p className="solution-shell__eyebrow">{item.titleZh}</p>
+            <p className="solution-shell__eyebrow">{item.titleEn}</p>
           </div>
-          <h2 className="solution-shell__title">{item.titleEn}</h2>
-          <p className="solution-shell__summary">{item.summary}</p>
+          <h2 className="solution-shell__title">{item.titleZh}</h2>
+          <p className="solution-shell__summary">{item.problemSummary}</p>
+          <p className="solution-shell__summary">{item.approachSummary}</p>
           <ul className="solution-shell__list">
             {item.outcomes.map((outcome) => (
               <li key={outcome}>

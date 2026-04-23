@@ -23,10 +23,10 @@ export type Solution = {
   slug: string;
   titleZh: string;
   titleEn: string;
-  summary: string;
-  painPoints: string[];
-  outcomes: string[];
-  capabilities: string[];
+  problemSummary: string;
+  approachSummary: string;
+  outcomes: [string, string, string, ...string[]];
+  governanceControls: [string, string, ...string[]];
   integrations: string[];
   ctaLabel: string;
   featured: boolean;
@@ -36,7 +36,6 @@ export type Industry = {
   slug: string;
   titleZh: string;
   titleEn: string;
-  summary: string;
   featured: boolean;
 };
 
@@ -46,9 +45,8 @@ export type CaseStudy = {
   industry: string;
   challenge: string;
   solution: string;
-  results: string[];
-  governance: string[];
-  techStack: string[];
+  results: [string, string, string, ...string[]];
+  governance: [string, string, ...string[]];
   featured: boolean;
 };
 
@@ -56,10 +54,8 @@ export type Insight = {
   slug: string;
   titleZh: string;
   titleEn: string;
-  excerpt: string;
   publishedAt: string;
   tags: string[];
   featured: boolean;
   body: string[];
 };
-

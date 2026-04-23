@@ -20,8 +20,7 @@ export default function CaseStudiesPage() {
     <>
       <PageHero
         eyebrow="Case Studies"
-        title="匿名案例库将证明交付能力，而不是只讲概念"
-        description="案例区采用问题、方案、结果与治理结构，帮助访客快速建立信任。"
+        title="案例以问题-方案-结果-治理四段式呈现交付能力"
         actions={
           <>
             <Button href="/book">免费咨询</Button>
@@ -36,7 +35,6 @@ export default function CaseStudiesPage() {
       </section>
       <CtaBanner
         title="把你的业务流程也变成下一条可验证结果"
-        description="案例页的价值不是讲故事，而是帮你判断哪些流程最适合成为第一批自动化试点。"
         primaryHref="/book"
         primaryLabel="预约流程诊断"
       />

@@ -3,9 +3,9 @@ import { notFound } from "next/navigation";
 
 import { CtaBanner } from "@/components/sections/cta-banner";
 import { PageHero } from "@/components/sections/page-hero";
+import { SolutionDetailBoard } from "@/components/sections/solution-detail-board";
 import { buildPageMetadata } from "@/lib/seo/metadata";
 import { getSolutionBySlug } from "@/lib/content/solutions";
-import { Card } from "@/components/ui/card";
 import { Section } from "@/components/ui/section";
 
 type SolutionDetailPageProps = {
@@ -28,7 +28,7 @@ export async function generateMetadata({
 
   return buildPageMetadata({
     title: solution.titleZh,
-    description: solution.summary,
+    description: solution.problemSummary,
     pathname: `/solutions/${slug}`,
   });
 }
@@ -43,42 +43,18 @@ export default async function SolutionDetailPage({ params }: SolutionDetailPageP
 
   return (
     <>
-      <PageHero
-        eyebrow="Solution Detail"
-        title={solution.titleZh}
-        description={solution.summary}
-      />
+      <PageHero eyebrow="Solution Detail" title={solution.titleZh} />
       <Section className="pt-0">
-        <div className="grid gap-6 lg:grid-cols-3">
-          <Card className="p-6">
-            <h2 className="text-lg font-medium text-white">典型痛点</h2>
-            <ul className="mt-4 space-y-2 text-sm leading-7 text-white/70">
-              {solution.painPoints.map((item) => (
-                <li key={item}>• {item}</li>
-              ))}
-            </ul>
-          </Card>
-          <Card className="p-6">
-            <h2 className="text-lg font-medium text-white">预期结果</h2>
-            <ul className="mt-4 space-y-2 text-sm leading-7 text-white/70">
-              {solution.outcomes.map((item) => (
-                <li key={item}>• {item}</li>
-              ))}
-            </ul>
-          </Card>
-          <Card className="p-6">
-            <h2 className="text-lg font-medium text-white">接入能力</h2>
-            <ul className="mt-4 space-y-2 text-sm leading-7 text-white/70">
-              {solution.integrations.map((item) => (
-                <li key={item}>• {item}</li>
-              ))}
-            </ul>
-          </Card>
-        </div>
+        <SolutionDetailBoard
+          problem={solution.problemSummary}
+          approach={solution.approachSummary}
+          outcomes={solution.outcomes}
+          governance={solution.governanceControls}
+          integrations={solution.integrations}
+        />
       </Section>
       <CtaBanner
         title={solution.ctaLabel}
-        description="把这个方案映射到你的团队流程里，关键是先明确边界、权限和结果指标。"
         primaryHref="/book"
         primaryLabel="免费咨询"
         secondaryHref="/contact"

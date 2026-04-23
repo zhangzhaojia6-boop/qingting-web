@@ -12,12 +12,13 @@ export function CaseStudyGrid({ items }: CaseStudyGridProps) {
       {items.map((item) => (
         <article key={item.slug} className="case-shell">
           <div className="case-shell__top">
-            <p className="case-shell__eyebrow">{item.clientLabel}</p>
+            <p className="case-shell__eyebrow">{item.industry}</p>
           </div>
-          <h2 className="case-shell__title">{item.industry}</h2>
+          <h2 className="case-shell__title">{item.clientLabel}</h2>
           <p className="case-shell__summary">{item.challenge}</p>
+          <p className="case-shell__summary">{item.solution}</p>
           <ul className="case-shell__list">
-            {item.results.map((result) => (
+            {item.results.slice(0, 3).map((result) => (
               <li key={result}>
                 <span className="case-shell__bullet" />
                 <span>{result}</span>
