@@ -26,3 +26,10 @@ export const homeFaqs = [
     answer: "不会。我们会保留人工接管、审批、日志和权限控制，让流程可追踪、可审计、可治理。",
   },
 ];
+
+export const homeBoardModules = [
+  { id: "01", route: "/" },
+  { id: "02", route: "/" },
+  { id: "03", route: "/" },
+  { id: "04", route: "/" },
+] as const;
