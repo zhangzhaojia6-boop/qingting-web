@@ -14,11 +14,7 @@ export const metadata: Metadata = buildPageMetadata({
 export default function BookPage() {
   return (
     <>
-      <PageHero
-        eyebrow="Book"
-        title="预约一次免费的业务流程诊断"
-        description="如果你已经知道哪个流程最值得先做，我们可以从 ROI、边界和治理要求开始拆解。"
-      />
+      <PageHero eyebrow="Book" title="预约一次免费的流程边界诊断" />
       <Section className="pt-0" innerClassName="max-w-3xl">
         <ContactForm mode="book" action="/api/book" />
       </Section>

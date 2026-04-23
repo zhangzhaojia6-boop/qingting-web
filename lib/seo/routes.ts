@@ -9,8 +9,14 @@ type SitemapInput = {
   insights: Insight[];
 };
 
+const NON_INDEXED_PATHS = new Set(["/system-preview"]);
+
 function buildAbsoluteUrl(pathname: string) {
   return `${getSiteUrl()}${pathname === "/" ? "" : pathname}`;
+}
+
+function filterPublicPathnames(pathnames: string[]) {
+  return pathnames.filter((pathname) => !NON_INDEXED_PATHS.has(pathname));
 }
 
 export function buildSitemapEntries({
@@ -19,7 +25,7 @@ export function buildSitemapEntries({
   caseStudies,
   insights,
 }: SitemapInput) {
-  const staticRoutes = [
+  const staticRoutes = filterPublicPathnames([
     "/",
     "/solutions",
     "/industries",
@@ -32,7 +38,7 @@ export function buildSitemapEntries({
     "/contact",
     "/privacy",
     "/terms",
-  ];
+  ]);
 
   return [
     ...staticRoutes.map((pathname) => ({
