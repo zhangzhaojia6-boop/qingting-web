@@ -1,14 +1,22 @@
 import { BrandWordmark } from "@/components/branding/brand-wordmark";
 import { getFeaturedCaseStudies } from "@/lib/content/case-studies";
 import { getFeaturedSolutions } from "@/lib/content/solutions";
-import { homeFaqs, homeMetrics, homePainPoints } from "@/content/home";
+import {
+  homeBoardModules,
+  homeConversionFunnelItems,
+  homeFaqs,
+  homeHeroDevices,
+  homeHeroSignals,
+  homeInfoArchitectureItems,
+  homeMetrics,
+} from "@/content/home";
 import { methodologySteps } from "@/content/methodology";
 import { HeroFlowVisual } from "@/components/sections/hero-flow-visual";
+import { InfoArchitectureBoard } from "@/components/sections/info-architecture-board";
+import { ConversionFunnelBoard } from "@/components/sections/conversion-funnel-board";
 import { siteSettings } from "@/content/site";
 import { SeoJsonLd } from "@/components/layout/seo-json-ld";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
 import { CaseStudyGrid } from "@/components/sections/case-study-grid";
 import { CtaBanner } from "@/components/sections/cta-banner";
 import { FaqList } from "@/components/sections/faq-list";
@@ -23,38 +31,40 @@ export default function HomePage() {
   const featuredCaseStudies = getFeaturedCaseStudies();
   const organizationJsonLd = buildOrganizationJsonLd(siteSettings);
   const faqJsonLd = buildFaqJsonLd(homeFaqs);
+  const heroTitle = "让业务流程自己交付";
+  const heroRails = featuredSolutions.slice(0, 2);
+  const [heroModule, architectureModule, funnelModule, responsiveModule] = homeBoardModules;
 
   return (
     <>
       <SeoJsonLd id="home-organization-jsonld" data={organizationJsonLd} />
       <SeoJsonLd id="home-faq-jsonld" data={faqJsonLd} />
-      <section className="pb-18 pt-10 md:pb-24 md:pt-14">
+      <section className="hero-cover pb-18 pt-8 md:pb-24 md:pt-12">
         <div className="content-shell">
           <div className="hero-stage">
             <div className="hero-stage__copy">
-              <Badge>Enterprise AI Automation</Badge>
-              <BrandWordmark className="mt-8" size="lg" subtitle="AI WORKFLOW SYSTEMS" />
-              <h1 className="hero-stage__title">{siteSettings.taglines.zh}</h1>
-              <p className="hero-stage__description">
-                为销售、客服、运营、财务与管理层构建可上线的 AI 自动化系统，从试点到规模化落地。
+              <BrandWordmark size="sm" subtitle="ENTERPRISE AI AUTOMATION" />
+              <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--accent)]">
+                {heroModule.id}/{responsiveModule.id} · {heroModule.title}
               </p>
-              <div className="flex flex-col gap-4 sm:flex-row">
+              <h1 className="hero-stage__title">{heroTitle}</h1>
+              <div className="hero-stage__actions flex flex-col gap-4 sm:flex-row">
                 <Button href={siteSettings.primaryCta.href}>{siteSettings.primaryCta.labelZh}</Button>
                 <Button href={siteSettings.secondaryCta.href} variant="secondary">
                   {siteSettings.secondaryCta.labelZh}
                 </Button>
               </div>
-              <div className="hero-stage__rails">
-                {featuredSolutions.map((item) => (
-                  <div key={item.slug} className="hero-stage__rail">
-                    <p className="hero-stage__rail-title">{item.titleZh}</p>
-                    <p className="hero-stage__rail-copy">{item.summary}</p>
-                  </div>
+              <nav className="hero-stage__rails" aria-label="精选方案">
+                {heroRails.map((item, index) => (
+                  <a key={item.slug} href={`/solutions/${item.slug}`} className="hero-stage__rail">
+                    <span className="hero-stage__rail-index">{String(index + 1).padStart(2, "0")}</span>
+                    <span className="hero-stage__rail-title">{item.titleZh}</span>
+                  </a>
                 ))}
-              </div>
+              </nav>
             </div>
             <div className="hero-stage__visual">
-              <HeroFlowVisual />
+              <HeroFlowVisual signals={homeHeroSignals} devices={homeHeroDevices} />
             </div>
           </div>
         </div>
@@ -63,31 +73,28 @@ export default function HomePage() {
       <Section className="pt-0">
         <div className="mb-8 max-w-2xl space-y-3">
           <p className="text-sm font-medium uppercase tracking-[0.24em] text-[var(--accent)]">
-            Pain Points
+            {architectureModule.id} · {architectureModule.title}
           </p>
           <h2 className="text-3xl font-semibold tracking-tight text-white md:text-4xl">
-            先解决高成本、重复性强、跨系统断裂的流程问题
+            统一入口、流程引擎与经营看板的三层信息架构
           </h2>
         </div>
-        <div className="grid gap-4 md:grid-cols-2">
-          {homePainPoints.map((item) => (
-            <Card key={item} className="p-6">
-              <p className="text-base leading-8 text-white/74">{item}</p>
-            </Card>
-          ))}
-        </div>
+        <InfoArchitectureBoard items={homeInfoArchitectureItems} />
       </Section>
 
       <Section className="pt-0">
         <div className="mb-8 max-w-2xl space-y-3">
           <p className="text-sm font-medium uppercase tracking-[0.24em] text-[var(--accent)]">
-            Outcomes
+            {funnelModule.id} · {funnelModule.title}
           </p>
           <h2 className="text-3xl font-semibold tracking-tight text-white md:text-4xl">
-            让流程优化结果可以被看见、被衡量、被复用
+            从识别到复盘的转化漏斗按阶段闭环
           </h2>
         </div>
-        <MetricGrid items={homeMetrics} />
+        <ConversionFunnelBoard items={homeConversionFunnelItems} />
+        <div className="mt-8">
+          <MetricGrid items={homeMetrics} />
+        </div>
       </Section>
 
       <Section className="pt-0">
@@ -138,7 +145,6 @@ export default function HomePage() {
 
       <CtaBanner
         title="预约一次免费的 ROI 诊断"
-        description="如果你已经知道团队里哪些流程最值得先做，我们可以从试点边界、系统连接和治理要求开始讨论。"
         primaryHref="/book"
         primaryLabel="免费咨询"
         secondaryHref="/contact"
