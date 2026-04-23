@@ -22,7 +22,7 @@ export function Button({
   className = "",
 }: ButtonProps) {
   const classes = [
-    "inline-flex items-center justify-center",
+    "inline-flex items-center justify-center text-[var(--portal-color-text-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--portal-color-brand-primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--portal-color-surface-base)]",
     variantClasses[variant],
     className,
   ]

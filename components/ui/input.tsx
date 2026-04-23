@@ -10,7 +10,7 @@ export function Input({ type = "text", name, placeholder }: InputProps) {
       type={type}
       name={name}
       placeholder={placeholder}
-      className="w-full rounded-2xl border border-white/12 bg-white/5 px-4 py-3 text-sm text-white placeholder:text-white/35 focus:border-[var(--accent)] focus:outline-none"
+      className="w-full rounded-[var(--portal-radius-base)] border border-[var(--portal-color-border-subtle)] bg-white/5 px-4 py-3 text-sm text-[var(--portal-color-text-primary)] placeholder:text-white/35 transition-colors duration-[var(--portal-motion-enter-ms)] focus:border-[var(--portal-color-brand-primary)] focus:outline-none"
     />
   );
 }

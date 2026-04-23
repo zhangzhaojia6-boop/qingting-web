@@ -9,11 +9,10 @@ type PageShellProps = {
 
 export function PageShell({ children }: PageShellProps) {
   return (
-    <>
+    <div className="min-h-screen bg-[var(--portal-color-surface-base)] text-[var(--portal-color-text-primary)]">
       <SiteHeader />
       <main>{children}</main>
       <SiteFooter />
-    </>
+    </div>
   );
 }
-

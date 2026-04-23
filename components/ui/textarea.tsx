@@ -10,7 +10,7 @@ export function Textarea({ name, placeholder, rows = 5 }: TextareaProps) {
       name={name}
       placeholder={placeholder}
       rows={rows}
-      className="w-full rounded-3xl border border-white/12 bg-white/5 px-4 py-3 text-sm text-white placeholder:text-white/35 focus:border-[var(--accent)] focus:outline-none"
+      className="w-full rounded-[calc(var(--portal-radius-base)+0.5rem)] border border-[var(--portal-color-border-subtle)] bg-white/5 px-4 py-3 text-sm text-[var(--portal-color-text-primary)] placeholder:text-white/35 transition-colors duration-[var(--portal-motion-enter-ms)] focus:border-[var(--portal-color-brand-primary)] focus:outline-none"
     />
   );
 }
