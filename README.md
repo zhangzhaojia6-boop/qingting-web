@@ -4,9 +4,16 @@
 
 ## 当前状态
 
-- 已完成首轮信息架构、设计规格和实施计划文档
-- 已建立 Next.js 项目骨架与营销路由占位
-- 下一步将继续补全设计 tokens、内容数据层和首页模块
+- 已完成 01-13 页面模块复刻与内容契约测试
+- 已新增 `/system-preview`（14-18 内部验收板块）
+- 已接入目标图、设计 token、页面契约、SEO 约束测试
+
+## 验收与收录约束
+
+- `/system-preview` 仅用于内部验收，不出现在主导航/页脚导航
+- `/system-preview` 通过 `robots` 设置为 `index: false`、`follow: false`
+- `sitemap` 显式排除 `/system-preview`
+- 视觉对照清单：`docs/superpowers/reference/visual-diffs/2026-04-23/checklist.md`
 
 ## 本地开发
 
@@ -52,6 +59,6 @@ npm run build
 
 ## 文档
 
-- 设计规格：`docs/superpowers/specs/2026-04-20-ai-automation-portal-design.md`
-- 实施计划：`docs/superpowers/plans/2026-04-20-ai-automation-portal.md`
+- 设计规格：`docs/superpowers/specs/2026-04-23-portal-full-refactor-design.md`
+- 实施计划：`docs/superpowers/plans/2026-04-23-portal-1to1-refactor.md`
 
