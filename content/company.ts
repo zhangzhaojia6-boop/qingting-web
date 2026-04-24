@@ -1,15 +1,12 @@
 export const aboutDifferentiators = [
   {
     title: "不是聊天机器人展示站",
-    description: "我们聚焦可交付、可追踪、可治理的业务流程自动化，而不是只做一层会话界面。",
   },
   {
     title: "不是空泛 AI 咨询",
-    description: "从试点边界、系统连接、人工协作到上线治理，目标始终是可运行结果。",
   },
   {
     title: "不是一次性项目外包",
-    description: "我们会把经验沉淀成流程模板、场景库与方法论，让交付能力可以被复制。",
   },
 ];
 

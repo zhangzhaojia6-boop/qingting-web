@@ -20,6 +20,7 @@ export default function InsightsPage() {
       <PageHero
         eyebrow="Insights"
         title="内容与洞察将为 SEO 与品牌长期建设服务"
+        referenceModule="10"
       />
       <Section className="pt-0">
         <InsightListBoard items={insights} />

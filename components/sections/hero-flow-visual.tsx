@@ -18,6 +18,11 @@ type HeroFlowVisualProps = {
 export function HeroFlowVisual({ signals, devices }: HeroFlowVisualProps) {
   return (
     <div className="hero-flow" aria-hidden="true">
+      <img
+        src="/reference/artboards/01.png"
+        alt="module 01 reference"
+        className="hero-flow__reference-image pointer-events-none absolute inset-4 h-[calc(100%-2rem)] w-[calc(100%-2rem)] rounded-[1.6rem]"
+      />
       <div className="hero-flow__veil" />
       <div className="hero-flow__grid" />
       <div className="hero-flow__orb hero-flow__orb--north" />
@@ -49,19 +54,19 @@ export function HeroFlowVisual({ signals, devices }: HeroFlowVisualProps) {
         {signals.map((signal) => (
           <div
             key={signal.id}
-            className="rounded-full border border-white/20 bg-black/35 px-3 py-1.5 text-[11px] uppercase tracking-[0.18em] text-white/86"
+            className="rounded-full border border-[var(--portal-color-border-subtle)] bg-white/84 px-3 py-1.5 text-[11px] uppercase tracking-[0.18em] text-[var(--portal-color-text-primary)]"
           >
-            <span className="text-white/56">{signal.label}</span>
-            <span className="mx-1 text-white/40">/</span>
+            <span className="text-[var(--portal-color-text-muted)]">{signal.label}</span>
+            <span className="mx-1 text-[var(--portal-color-text-muted)]">/</span>
             <span>{signal.value}</span>
           </div>
         ))}
       </div>
       <div className="pointer-events-none absolute bottom-4 left-4 z-20 hidden grid-cols-3 gap-2 md:grid">
         {devices.map((device) => (
-          <div key={device.id} className="rounded-xl border border-white/14 bg-black/40 px-3 py-2">
-            <p className="text-[10px] uppercase tracking-[0.14em] text-white/58">{device.label}</p>
-            <p className="mt-1 text-xs font-medium text-white/86">{device.focus}</p>
+          <div key={device.id} className="rounded-xl border border-[var(--portal-color-border-subtle)] bg-white/88 px-3 py-2">
+            <p className="text-[10px] uppercase tracking-[0.14em] text-[var(--portal-color-text-muted)]">{device.label}</p>
+            <p className="mt-1 text-xs font-medium text-[var(--portal-color-text-primary)]">{device.focus}</p>
           </div>
         ))}
       </div>

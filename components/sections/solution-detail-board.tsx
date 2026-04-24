@@ -59,7 +59,7 @@ export function SolutionDetailBoard({
             </li>
           ))}
         </ul>
-        <div className="solution-shell__footer text-sm text-white/60">接入：{integrations.join(" / ")}</div>
+        <div className="solution-shell__footer text-sm text-[var(--portal-color-text-muted)]">接入：{integrations.join(" / ")}</div>
       </article>
     </div>
   );

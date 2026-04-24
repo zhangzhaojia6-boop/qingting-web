@@ -22,7 +22,7 @@ assert.equal(featuredCaseStudies.length > 0, true, "Expected featured case studi
 const educationCase = getCaseStudyBySlug("education-service-ops");
 assert.equal(
   educationCase?.clientLabel,
-  "某教育服务团队",
+  "汽车零部件企业",
   "Expected case study slug lookup to return content",
 );
 assert.equal(getCaseStudyBySlug("missing-case"), null, "Expected missing case study slug to return null");

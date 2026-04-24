@@ -16,17 +16,12 @@ export const metadata: Metadata = buildPageMetadata({
 export default function AboutPage() {
   return (
     <>
-      <PageHero
-        eyebrow="About"
-        title="关于倾听网络"
-        description="我们的目标不是把 AI 做得看起来很酷，而是把流程做得更高效、更稳定、更可复制。"
-      />
+      <PageHero eyebrow="About" title="关于倾听网络" />
       <Section className="pt-0">
         <div className="grid gap-4 md:grid-cols-3">
           {aboutDifferentiators.map((item) => (
             <Card key={item.title} className="p-6">
               <h2 className="text-lg font-medium text-white">{item.title}</h2>
-              <p className="mt-4 text-sm leading-7 text-white/68">{item.description}</p>
             </Card>
           ))}
         </div>
@@ -50,7 +45,6 @@ export default function AboutPage() {
       </Section>
       <CtaBanner
         title="如果你更关心结果和落地，我们会更合适"
-        description="无论你是想先做一个试点，还是想梳理更长期的方法论，我们都可以从最具体的流程问题开始。"
         primaryHref="/book"
         primaryLabel="预约沟通"
       />

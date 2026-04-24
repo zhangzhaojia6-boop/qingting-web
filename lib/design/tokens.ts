@@ -1,19 +1,19 @@
 export const portalDesignTokens = {
   color: {
     brand: {
-      primary: "#8FD8FF",
-      secondary: "#86F0D1",
+      primary: "#2F63E0",
+      secondary: "#5A84ED",
     },
     text: {
-      primary: "#F5F7FA",
-      muted: "#AAB3C0",
+      primary: "#182A4A",
+      muted: "#64789B",
     },
     surface: {
-      base: "#07090D",
-      soft: "#0D1117",
+      base: "#EDF3FC",
+      soft: "#F7FAFF",
     },
     border: {
-      subtle: "rgba(255, 255, 255, 0.12)",
+      subtle: "rgba(47, 99, 224, 0.14)",
     },
   },
   radius: {

@@ -9,7 +9,7 @@ export function Badge({ children, className = "" }: BadgeProps) {
   return (
     <span
       className={[
-        "inline-flex items-center rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium uppercase tracking-[0.22em] text-[var(--accent)]",
+        "inline-flex items-center rounded-full border border-[var(--portal-color-border-subtle)] bg-[rgba(47,99,224,0.08)] px-3 py-1 text-xs font-medium uppercase tracking-[0.22em] text-[var(--accent)]",
         className,
       ]
         .filter(Boolean)
@@ -19,4 +19,3 @@ export function Badge({ children, className = "" }: BadgeProps) {
     </span>
   );
 }
-

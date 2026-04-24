@@ -31,7 +31,8 @@ export default function HomePage() {
   const featuredCaseStudies = getFeaturedCaseStudies();
   const organizationJsonLd = buildOrganizationJsonLd(siteSettings);
   const faqJsonLd = buildFaqJsonLd(homeFaqs);
-  const heroTitle = "让业务流程自己交付";
+  const heroTitle = "制造业 AI 自动化门户";
+  const heroSubtitle = "让工厂运营更智能，更高效，更可控";
   const heroRails = featuredSolutions.slice(0, 2);
   const [heroModule, architectureModule, funnelModule, responsiveModule] = homeBoardModules;
 
@@ -48,6 +49,7 @@ export default function HomePage() {
                 {heroModule.id}/{responsiveModule.id} · {heroModule.title}
               </p>
               <h1 className="hero-stage__title">{heroTitle}</h1>
+              <p className="hero-stage__description">{heroSubtitle}</p>
               <div className="hero-stage__actions flex flex-col gap-4 sm:flex-row">
                 <Button href={siteSettings.primaryCta.href}>{siteSettings.primaryCta.labelZh}</Button>
                 <Button href={siteSettings.secondaryCta.href} variant="secondary">
@@ -75,7 +77,7 @@ export default function HomePage() {
           <p className="text-sm font-medium uppercase tracking-[0.24em] text-[var(--accent)]">
             {architectureModule.id} · {architectureModule.title}
           </p>
-          <h2 className="text-3xl font-semibold tracking-tight text-white md:text-4xl">
+          <h2 className="text-3xl font-semibold tracking-tight text-[var(--portal-color-text-primary)] md:text-4xl">
             统一入口、流程引擎与经营看板的三层信息架构
           </h2>
         </div>
@@ -87,7 +89,7 @@ export default function HomePage() {
           <p className="text-sm font-medium uppercase tracking-[0.24em] text-[var(--accent)]">
             {funnelModule.id} · {funnelModule.title}
           </p>
-          <h2 className="text-3xl font-semibold tracking-tight text-white md:text-4xl">
+          <h2 className="text-3xl font-semibold tracking-tight text-[var(--portal-color-text-primary)] md:text-4xl">
             从识别到复盘的转化漏斗按阶段闭环
           </h2>
         </div>
@@ -102,7 +104,7 @@ export default function HomePage() {
           <p className="text-sm font-medium uppercase tracking-[0.24em] text-[var(--accent)]">
             Solutions
           </p>
-          <h2 className="text-3xl font-semibold tracking-tight text-white md:text-4xl">
+          <h2 className="text-3xl font-semibold tracking-tight text-[var(--portal-color-text-primary)] md:text-4xl">
             按业务结果组织的自动化解决方案矩阵
           </h2>
         </div>
@@ -114,7 +116,7 @@ export default function HomePage() {
           <p className="text-sm font-medium uppercase tracking-[0.24em] text-[var(--accent)]">
             Methodology
           </p>
-          <h2 className="text-3xl font-semibold tracking-tight text-white md:text-4xl">
+          <h2 className="text-3xl font-semibold tracking-tight text-[var(--portal-color-text-primary)] md:text-4xl">
             Audit → Map → Automate → Govern → Scale
           </h2>
         </div>
@@ -126,7 +128,7 @@ export default function HomePage() {
           <p className="text-sm font-medium uppercase tracking-[0.24em] text-[var(--accent)]">
             Case Studies
           </p>
-          <h2 className="text-3xl font-semibold tracking-tight text-white md:text-4xl">
+          <h2 className="text-3xl font-semibold tracking-tight text-[var(--portal-color-text-primary)] md:text-4xl">
             用匿名案例证明交付能力，而不是停留在概念层
           </h2>
         </div>
@@ -136,7 +138,7 @@ export default function HomePage() {
       <Section className="pt-0">
         <div className="mb-8 max-w-2xl space-y-3">
           <p className="text-sm font-medium uppercase tracking-[0.24em] text-[var(--accent)]">FAQ</p>
-          <h2 className="text-3xl font-semibold tracking-tight text-white md:text-4xl">
+          <h2 className="text-3xl font-semibold tracking-tight text-[var(--portal-color-text-primary)] md:text-4xl">
             先回答最常见的采购与落地问题
           </h2>
         </div>

@@ -43,7 +43,7 @@ export default async function SolutionDetailPage({ params }: SolutionDetailPageP
 
   return (
     <>
-      <PageHero eyebrow="Solution Detail" title={solution.titleZh} />
+      <PageHero eyebrow="Solution Detail" title={solution.titleZh} referenceModule="06" />
       <Section className="pt-0">
         <SolutionDetailBoard
           problem={solution.problemSummary}

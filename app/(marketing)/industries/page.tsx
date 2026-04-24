@@ -21,6 +21,7 @@ export default function IndustriesPage() {
       <PageHero
         eyebrow="Industries"
         title="行业模板将在第二阶段继续充实"
+        referenceModule="09"
         actions={
           <Button href="/contact" variant="secondary">
             告诉我们你的行业场景

@@ -17,27 +17,27 @@ export function ContactForm({ mode, action }: ContactFormProps) {
       <form action={action} method="post" className="grid gap-5">
         <input type="hidden" name="formMode" value={mode} />
         <div className="grid gap-5 md:grid-cols-2">
-          <label className="grid gap-2 text-sm text-white/72">
+          <label className="grid gap-2 text-sm text-[var(--portal-color-text-muted)]">
             姓名
             <Input name="name" placeholder="输入姓名" />
           </label>
-          <label className="grid gap-2 text-sm text-white/72">
+          <label className="grid gap-2 text-sm text-[var(--portal-color-text-muted)]">
             邮箱
             <Input name="email" type="email" placeholder="name@company.com" />
           </label>
         </div>
 
-        <label className="grid gap-2 text-sm text-white/72">
+        <label className="grid gap-2 text-sm text-[var(--portal-color-text-muted)]">
           公司名称
           <Input name="company" placeholder="输入公司名称" />
         </label>
 
         {isBookMode ? (
-          <label className="grid gap-2 text-sm text-white/72">
+          <label className="grid gap-2 text-sm text-[var(--portal-color-text-muted)]">
             团队规模
             <select
               name="teamSize"
-              className="w-full rounded-[var(--portal-radius-base)] border border-[var(--portal-color-border-subtle)] bg-white/5 px-4 py-3 text-sm text-[var(--portal-color-text-primary)] transition-colors duration-[var(--portal-motion-enter-ms)] focus:border-[var(--portal-color-brand-primary)] focus:outline-none"
+              className="w-full rounded-[var(--portal-radius-base)] border border-[var(--portal-color-border-subtle)] bg-white/90 px-4 py-3 text-sm text-[var(--portal-color-text-primary)] transition-colors duration-[var(--portal-motion-enter-ms)] focus:border-[var(--portal-color-brand-primary)] focus:outline-none"
               defaultValue=""
             >
               <option value="" disabled className="text-black">
@@ -52,7 +52,7 @@ export function ContactForm({ mode, action }: ContactFormProps) {
           </label>
         ) : null}
 
-        <label className="grid gap-2 text-sm text-white/72">
+        <label className="grid gap-2 text-sm text-[var(--portal-color-text-muted)]">
           {isBookMode ? "优先流程" : "流程问题"}
           <Textarea
             name={isBookMode ? "useCase" : "message"}
@@ -70,7 +70,7 @@ export function ContactForm({ mode, action }: ContactFormProps) {
 
         <button
           type="submit"
-          className="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-medium text-black transition-transform duration-[var(--portal-motion-enter-ms)] hover:-translate-y-0.5"
+          className="inline-flex items-center justify-center rounded-full bg-[var(--portal-color-brand-primary)] px-6 py-3 text-sm font-medium text-white transition-transform duration-[var(--portal-motion-enter-ms)] hover:-translate-y-0.5"
         >
           {isBookMode ? "提交预约需求" : "提交咨询"}
         </button>

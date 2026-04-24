@@ -27,7 +27,7 @@ export async function generateMetadata({
 
   return buildPageMetadata({
     title: insight.titleZh,
-    description: insight.excerpt,
+    description: insight.body[0] ?? insight.titleZh,
     pathname: `/insights/${slug}`,
   });
 }
@@ -42,7 +42,7 @@ export default async function InsightDetailPage({ params }: InsightDetailPagePro
 
   return (
     <>
-      <PageHero eyebrow="Insight Detail" title={insight.titleZh} description={insight.excerpt} />
+      <PageHero eyebrow="Insight Detail" title={insight.titleZh} />
       <Section className="pt-0" innerClassName="max-w-3xl">
         <SimpleRichText paragraphs={insight.body} />
       </Section>

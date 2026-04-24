@@ -26,7 +26,7 @@ export const metadata: Metadata = {
 export default function SystemPreviewPage() {
   return (
     <>
-      <PageHero eyebrow="System Preview" title="内部验收资产总览（14-18）" />
+      <PageHero eyebrow="System Preview" title="内部验收资产总览（14-18）" referenceModule="14" />
       <Section className="pt-0">
         <DesignTokensBoard items={designTokenItems} />
       </Section>

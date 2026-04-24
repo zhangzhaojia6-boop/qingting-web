@@ -21,6 +21,7 @@ export default function SolutionsPage() {
       <PageHero
         eyebrow="Solutions"
         title="按问题-方案-结果-治理组织的 AI 自动化解决方案"
+        referenceModule="05"
         actions={
           <>
             <Button href="/book">免费咨询</Button>

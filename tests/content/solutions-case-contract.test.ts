@@ -1,4 +1,6 @@
 import assert from "node:assert/strict";
+import { existsSync } from "node:fs";
+import { resolve } from "node:path";
 
 import { caseStudies } from "../../content/case-studies";
 import { solutions } from "../../content/solutions";
@@ -43,4 +45,17 @@ assert.equal(
   caseStudies.every((item) => item.governance.length >= 2),
   true,
   "Expected all case studies to provide at least 2 governance items",
+);
+assert.equal(caseStudies.length >= 3, true, "Expected case studies page to have at least 3 cards");
+assert.equal(
+  caseStudies.every((item) => Boolean(item.coverImage)),
+  true,
+  "Expected all case studies to provide a local coverImage",
+);
+assert.equal(
+  caseStudies.every((item) =>
+    existsSync(resolve(process.cwd(), "public", item.coverImage.replace(/^\//, ""))),
+  ),
+  true,
+  "Expected every case study coverImage to exist under public/",
 );

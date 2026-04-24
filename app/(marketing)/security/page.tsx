@@ -20,6 +20,7 @@ export default function SecurityPage() {
       <PageHero
         eyebrow="Security & Governance"
         title="企业采购需要的不只是自动化，更是治理与可审计"
+        referenceModule="11"
       />
       <Section className="pt-0">
         <SecurityGovernanceBoard pillars={governancePillars} />
@@ -29,14 +30,14 @@ export default function SecurityPage() {
           <p className="text-sm font-medium uppercase tracking-[0.24em] text-[var(--accent)]">
             Deployment Modes
           </p>
-          <h2 className="text-3xl font-semibold tracking-tight text-white md:text-4xl">
+          <h2 className="text-3xl font-semibold tracking-tight text-[var(--portal-color-text-primary)] md:text-4xl">
             按业务边界选择部署方式，而不是一刀切
           </h2>
         </div>
         <div className="grid gap-4 md:grid-cols-3">
           {deploymentModes.map((item) => (
             <Card key={item.titleZh} className="p-6">
-              <h3 className="text-lg font-medium text-white">{item.titleZh}</h3>
+              <h3 className="text-lg font-medium text-[var(--portal-color-text-primary)]">{item.titleZh}</h3>
             </Card>
           ))}
         </div>

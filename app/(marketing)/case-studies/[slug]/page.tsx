@@ -43,7 +43,7 @@ export default async function CaseStudyDetailPage({ params }: CaseStudyDetailPag
 
   return (
     <>
-      <PageHero eyebrow="Case Study Detail" title={entry.clientLabel} />
+      <PageHero eyebrow="Case Study Detail" title={entry.clientLabel} referenceModule="08" />
       <Section className="pt-0">
         <CaseDetailBoard
           challenge={entry.challenge}

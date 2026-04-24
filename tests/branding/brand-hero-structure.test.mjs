@@ -70,7 +70,7 @@ assert.match(
 
 assert.match(
   caseGridSource,
-  /case-shell/,
+  /case-card/,
   "Expected case study grid to use branded case shell treatment.",
 );
 
@@ -136,6 +136,6 @@ assert.match(
 
 assert.match(
   globalStyles,
-  /\.case-shell/,
+  /\.case-card/,
   "Expected global styles to define branded case shell styling.",
 );

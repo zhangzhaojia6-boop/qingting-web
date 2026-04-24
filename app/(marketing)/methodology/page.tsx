@@ -24,12 +24,15 @@ export default function MethodologyPage() {
             <p className="mt-8 text-xs font-semibold uppercase tracking-[0.28em] text-[var(--accent)]">
               Methodology
             </p>
-            <h1 className="mt-4 text-5xl font-semibold tracking-[-0.04em] text-white md:text-7xl">
+            <h1 className="mt-4 text-5xl font-semibold tracking-[-0.04em] text-[var(--portal-color-text-primary)] md:text-7xl">
               Audit → Map → Automate → Govern → Scale
             </h1>
           </div>
           <div className="methodology-stage__signal">
-            <p className="text-xs font-medium uppercase tracking-[0.28em] text-white/42">
+            <div className="overflow-hidden rounded-2xl border border-[var(--portal-color-border-subtle)] bg-white/88 p-2">
+              <img src="/reference/modules/12.png" alt="module 12" className="h-auto w-full rounded-xl" />
+            </div>
+            <p className="text-xs font-medium uppercase tracking-[0.28em] text-[var(--portal-color-text-muted)]">
               What This Page Proves
             </p>
             <div className="methodology-stage__rail">
@@ -51,7 +54,7 @@ export default function MethodologyPage() {
       <Section className="pt-0 pb-12 md:pb-16">
         <div className="mb-8 max-w-2xl space-y-3">
           <p className="text-xs font-semibold uppercase tracking-[0.28em] text-[var(--accent)]">Flow Board</p>
-          <h2 className="text-3xl font-semibold tracking-tight text-white md:text-4xl">
+          <h2 className="text-3xl font-semibold tracking-tight text-[var(--portal-color-text-primary)] md:text-4xl">
             五个阶段串联为可复制的交付流程
           </h2>
         </div>
@@ -64,14 +67,14 @@ export default function MethodologyPage() {
             <p className="text-xs font-medium uppercase tracking-[0.28em] text-[var(--accent)]">
               Deliverables
             </p>
-            <h2 className="text-3xl font-semibold tracking-tight text-white md:text-4xl">
+            <h2 className="text-3xl font-semibold tracking-tight text-[var(--portal-color-text-primary)] md:text-4xl">
               每个阶段都要产出能被使用的东西
             </h2>
           </div>
           <div className="grid gap-4">
             {methodologyArtifacts.map((item) => (
-              <div key={item.label} className="border-t border-white/10 py-5">
-                <p className="text-lg font-medium text-white">{item.label}</p>
+              <div key={item.label} className="border-t border-[var(--portal-color-border-subtle)] py-5">
+                <p className="text-lg font-medium text-[var(--portal-color-text-primary)]">{item.label}</p>
               </div>
             ))}
           </div>
@@ -79,13 +82,13 @@ export default function MethodologyPage() {
       </Section>
 
       <Section className="pt-0">
-        <Card className="rounded-[2rem] border-white/8 px-6 py-8 shadow-none md:px-10 md:py-10">
+        <Card className="rounded-[2rem] border-[var(--portal-color-border-subtle)] px-6 py-8 shadow-none md:px-10 md:py-10">
           <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
             <div className="max-w-3xl space-y-4">
               <p className="text-sm font-medium uppercase tracking-[0.24em] text-[var(--accent)]">
                 Next Step
               </p>
-              <h2 className="text-3xl font-semibold tracking-tight text-white md:text-4xl">
+              <h2 className="text-3xl font-semibold tracking-tight text-[var(--portal-color-text-primary)] md:text-4xl">
                 先把第一个试点边界拆清楚
               </h2>
             </div>

@@ -4,7 +4,7 @@ import { siteSettings } from "@/content/site";
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-[var(--portal-color-border-subtle)] py-10 text-sm text-[var(--portal-color-text-muted)]">
+    <footer className="border-t border-[var(--portal-color-border-subtle)] bg-white/65 py-10 text-sm text-[var(--portal-color-text-muted)]">
       <div className="content-shell flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
         <div className="space-y-2">
           <BrandWordmark size="sm" subtitle="QINGTING NETWORK" />
@@ -13,7 +13,7 @@ export function SiteFooter() {
         </div>
         <div className="flex flex-wrap gap-4">
           {footerNavigation.map((item) => (
-            <a key={item.href} href={item.href} className="transition-colors hover:text-white">
+            <a key={item.href} href={item.href} className="transition-colors hover:text-[var(--portal-color-brand-primary)]">
               {item.labelZh}
             </a>
           ))}

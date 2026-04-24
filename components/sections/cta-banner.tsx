@@ -4,7 +4,6 @@ import { Section } from "@/components/ui/section";
 
 type CtaBannerProps = {
   title: string;
-  description: string;
   primaryHref: string;
   primaryLabel: string;
   secondaryHref?: string;
@@ -13,7 +12,6 @@ type CtaBannerProps = {
 
 export function CtaBanner({
   title,
-  description,
   primaryHref,
   primaryLabel,
   secondaryHref,
@@ -27,8 +25,7 @@ export function CtaBanner({
             <p className="text-sm font-medium uppercase tracking-[0.24em] text-[var(--accent)]">
               Next Step
             </p>
-            <h2 className="text-3xl font-semibold tracking-tight text-white md:text-4xl">{title}</h2>
-            <p className="text-base leading-8 text-white/70 md:text-lg">{description}</p>
+            <h2 className="text-3xl font-semibold tracking-tight text-[var(--portal-color-text-primary)] md:text-4xl">{title}</h2>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row">
             <Button href={primaryHref}>{primaryLabel}</Button>

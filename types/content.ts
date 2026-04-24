@@ -44,6 +44,7 @@ export type CaseStudy = {
   slug: string;
   clientLabel: string;
   industry: string;
+  coverImage: string;
   challenge: string;
   solution: string;
   results: [string, string, string, ...string[]];

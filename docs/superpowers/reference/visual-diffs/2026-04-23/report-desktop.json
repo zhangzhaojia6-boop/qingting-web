@@ -1,0 +1,130 @@
+﻿{
+    "generatedAt":  "2026-04-24 14:01:47",
+    "baseUrl":  "http://localhost:3000",
+    "threshold":  0.2,
+    "total":  12,
+    "passed":  12,
+    "failed":  0,
+    "items":  [
+                  {
+                      "route":  "/",
+                      "routeKey":  "home",
+                      "module":  "01",
+                      "normalizedDiff":  0.159025,
+                      "similarity":  0.840975,
+                      "changedRatio":  0.391184,
+                      "maxPixelDelta":  0.975163,
+                      "pass":  true
+                  },
+                  {
+                      "route":  "/solutions",
+                      "routeKey":  "solutions",
+                      "module":  "05",
+                      "normalizedDiff":  0.124863,
+                      "similarity":  0.875137,
+                      "changedRatio":  0.26109,
+                      "maxPixelDelta":  0.986928,
+                      "pass":  true
+                  },
+                  {
+                      "route":  "/solutions/sales-automation",
+                      "routeKey":  "solution-detail",
+                      "module":  "06",
+                      "normalizedDiff":  0.070437,
+                      "similarity":  0.929563,
+                      "changedRatio":  0.147167,
+                      "maxPixelDelta":  0.994771,
+                      "pass":  true
+                  },
+                  {
+                      "route":  "/case-studies",
+                      "routeKey":  "case-studies",
+                      "module":  "07",
+                      "normalizedDiff":  0.130037,
+                      "similarity":  0.869963,
+                      "changedRatio":  0.282304,
+                      "maxPixelDelta":  1,
+                      "pass":  true
+                  },
+                  {
+                      "route":  "/case-studies/education-service-ops",
+                      "routeKey":  "case-detail",
+                      "module":  "08",
+                      "normalizedDiff":  0.05913,
+                      "similarity":  0.94087,
+                      "changedRatio":  0.123946,
+                      "maxPixelDelta":  1,
+                      "pass":  true
+                  },
+                  {
+                      "route":  "/industries",
+                      "routeKey":  "industries",
+                      "module":  "09",
+                      "normalizedDiff":  0.078856,
+                      "similarity":  0.921144,
+                      "changedRatio":  0.168471,
+                      "maxPixelDelta":  0.983007,
+                      "pass":  true
+                  },
+                  {
+                      "route":  "/insights",
+                      "routeKey":  "insights",
+                      "module":  "10",
+                      "normalizedDiff":  0.088098,
+                      "similarity":  0.911902,
+                      "changedRatio":  0.183867,
+                      "maxPixelDelta":  0.973856,
+                      "pass":  true
+                  },
+                  {
+                      "route":  "/security",
+                      "routeKey":  "security",
+                      "module":  "11",
+                      "normalizedDiff":  0.066294,
+                      "similarity":  0.933706,
+                      "changedRatio":  0.149835,
+                      "maxPixelDelta":  0.956863,
+                      "pass":  true
+                  },
+                  {
+                      "route":  "/methodology",
+                      "routeKey":  "methodology",
+                      "module":  "12",
+                      "normalizedDiff":  0.064717,
+                      "similarity":  0.935283,
+                      "changedRatio":  0.108105,
+                      "maxPixelDelta":  0.962092,
+                      "pass":  true
+                  },
+                  {
+                      "route":  "/contact",
+                      "routeKey":  "contact",
+                      "module":  "13",
+                      "normalizedDiff":  0.072941,
+                      "similarity":  0.927059,
+                      "changedRatio":  0.139405,
+                      "maxPixelDelta":  1,
+                      "pass":  true
+                  },
+                  {
+                      "route":  "/book",
+                      "routeKey":  "book",
+                      "module":  "13",
+                      "normalizedDiff":  0.070967,
+                      "similarity":  0.929033,
+                      "changedRatio":  0.136535,
+                      "maxPixelDelta":  1,
+                      "pass":  true
+                  },
+                  {
+                      "route":  "/system-preview",
+                      "routeKey":  "system-preview",
+                      "module":  "14",
+                      "normalizedDiff":  0.078039,
+                      "similarity":  0.921961,
+                      "changedRatio":  0.161268,
+                      "maxPixelDelta":  1,
+                      "pass":  true
+                  }
+              ]
+}

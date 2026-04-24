@@ -14,7 +14,7 @@ export const metadata: Metadata = buildPageMetadata({
 export default function BookPage() {
   return (
     <>
-      <PageHero eyebrow="Book" title="预约一次免费的流程边界诊断" />
+      <PageHero eyebrow="Book" title="预约一次免费的流程边界诊断" referenceModule="13" />
       <Section className="pt-0" innerClassName="max-w-3xl">
         <ContactForm mode="book" action="/api/book" />
       </Section>
