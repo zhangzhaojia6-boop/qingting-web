@@ -1,0 +1,40 @@
+import type { Solution } from "../types/content";
+
+export const solutions: Solution[] = [
+  {
+    slug: "sales-automation",
+    titleZh: "销售自动化",
+    titleEn: "Sales Automation",
+    problemSummary: "线索进入后分配、跟进与记录回填脱节，导致高意向客户响应延迟。",
+    approachSummary: "围绕线索分层、任务编排和 CRM 自动回写建立统一销售执行链路。",
+    outcomes: ["缩短首次响应时间", "减少漏单", "提升跟进转化率"],
+    governanceControls: ["关键转派节点人工确认", "全流程操作日志可追溯", "客户数据权限按角色隔离"],
+    integrations: ["CRM", "企业微信", "邮件系统"],
+    ctaLabel: "预约销售流程诊断",
+    featured: true,
+  },
+  {
+    slug: "customer-service-ops",
+    titleZh: "客服自动化",
+    titleEn: "Customer Service Automation",
+    problemSummary: "高频重复咨询占用客服主力，复杂工单升级路径不清晰，SLA 波动明显。",
+    approachSummary: "以 AI 分流、知识库检索和工单升级编排构建分层客服处理机制。",
+    outcomes: ["提升响应速度", "降低人工重复劳动", "稳定服务体验"],
+    governanceControls: ["复杂场景强制人工复核", "对话与工单全量留痕", "升级策略按 SLA 规则固化"],
+    integrations: ["客服系统", "知识库", "工单平台"],
+    ctaLabel: "咨询客服自动化方案",
+    featured: true,
+  },
+  {
+    slug: "management-dashboard",
+    titleZh: "管理驾驶舱",
+    titleEn: "Management Dashboard",
+    problemSummary: "管理报表依赖多部门手工汇总，指标口径不统一，异常识别时点滞后。",
+    approachSummary: "打通业务系统与 BI，按统一口径自动生成日报、周报与异常告警摘要。",
+    outcomes: ["加快决策节奏", "减少人工汇总", "提升管理透明度"],
+    governanceControls: ["指标口径版本化管理", "异常告警升级路径固定", "关键经营数据复核闭环"],
+    integrations: ["BI 平台", "ERP", "业务系统"],
+    ctaLabel: "查看管理场景蓝图",
+    featured: false,
+  },
+];

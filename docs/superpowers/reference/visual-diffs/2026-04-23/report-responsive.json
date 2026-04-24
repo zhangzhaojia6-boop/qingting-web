@@ -1,0 +1,145 @@
+﻿{
+    "generatedAt":  "2026-04-24 14:01:47",
+    "baseUrl":  "http://localhost:3000",
+    "viewports":  [
+                      "desktop-1536x1024",
+                      "tablet-1024x1365",
+                      "mobile-390x844"
+                  ],
+    "totalRoutes":  12,
+    "fullyCapturedRoutes":  12,
+    "items":  [
+                  {
+                      "route":  "/",
+                      "routeKey":  "home",
+                      "desktopCapture":  true,
+                      "desktopBytes":  835031,
+                      "tabletCapture":  true,
+                      "tabletBytes":  656885,
+                      "mobileCapture":  true,
+                      "mobileBytes":  243417,
+                      "allCaptured":  true
+                  },
+                  {
+                      "route":  "/solutions",
+                      "routeKey":  "solutions",
+                      "desktopCapture":  true,
+                      "desktopBytes":  272853,
+                      "tabletCapture":  true,
+                      "tabletBytes":  307614,
+                      "mobileCapture":  true,
+                      "mobileBytes":  122967,
+                      "allCaptured":  true
+                  },
+                  {
+                      "route":  "/solutions/sales-automation",
+                      "routeKey":  "solution-detail",
+                      "desktopCapture":  true,
+                      "desktopBytes":  208090,
+                      "tabletCapture":  true,
+                      "tabletBytes":  221551,
+                      "mobileCapture":  true,
+                      "mobileBytes":  110530,
+                      "allCaptured":  true
+                  },
+                  {
+                      "route":  "/case-studies",
+                      "routeKey":  "case-studies",
+                      "desktopCapture":  true,
+                      "desktopBytes":  228299,
+                      "tabletCapture":  true,
+                      "tabletBytes":  174427,
+                      "mobileCapture":  true,
+                      "mobileBytes":  84042,
+                      "allCaptured":  true
+                  },
+                  {
+                      "route":  "/case-studies/education-service-ops",
+                      "routeKey":  "case-detail",
+                      "desktopCapture":  true,
+                      "desktopBytes":  198410,
+                      "tabletCapture":  true,
+                      "tabletBytes":  212963,
+                      "mobileCapture":  true,
+                      "mobileBytes":  102516,
+                      "allCaptured":  true
+                  },
+                  {
+                      "route":  "/industries",
+                      "routeKey":  "industries",
+                      "desktopCapture":  true,
+                      "desktopBytes":  177420,
+                      "tabletCapture":  true,
+                      "tabletBytes":  183946,
+                      "mobileCapture":  true,
+                      "mobileBytes":  102335,
+                      "allCaptured":  true
+                  },
+                  {
+                      "route":  "/insights",
+                      "routeKey":  "insights",
+                      "desktopCapture":  true,
+                      "desktopBytes":  199952,
+                      "tabletCapture":  true,
+                      "tabletBytes":  216307,
+                      "mobileCapture":  true,
+                      "mobileBytes":  99589,
+                      "allCaptured":  true
+                  },
+                  {
+                      "route":  "/security",
+                      "routeKey":  "security",
+                      "desktopCapture":  true,
+                      "desktopBytes":  180372,
+                      "tabletCapture":  true,
+                      "tabletBytes":  191208,
+                      "mobileCapture":  true,
+                      "mobileBytes":  102204,
+                      "allCaptured":  true
+                  },
+                  {
+                      "route":  "/methodology",
+                      "routeKey":  "methodology",
+                      "desktopCapture":  true,
+                      "desktopBytes":  145082,
+                      "tabletCapture":  true,
+                      "tabletBytes":  177295,
+                      "mobileCapture":  true,
+                      "mobileBytes":  84792,
+                      "allCaptured":  true
+                  },
+                  {
+                      "route":  "/contact",
+                      "routeKey":  "contact",
+                      "desktopCapture":  true,
+                      "desktopBytes":  153020,
+                      "tabletCapture":  true,
+                      "tabletBytes":  159858,
+                      "mobileCapture":  true,
+                      "mobileBytes":  95485,
+                      "allCaptured":  true
+                  },
+                  {
+                      "route":  "/book",
+                      "routeKey":  "book",
+                      "desktopCapture":  true,
+                      "desktopBytes":  148655,
+                      "tabletCapture":  true,
+                      "tabletBytes":  159158,
+                      "mobileCapture":  true,
+                      "mobileBytes":  94430,
+                      "allCaptured":  true
+                  },
+                  {
+                      "route":  "/system-preview",
+                      "routeKey":  "system-preview",
+                      "desktopCapture":  true,
+                      "desktopBytes":  143206,
+                      "tabletCapture":  true,
+                      "tabletBytes":  146294,
+                      "mobileCapture":  true,
+                      "mobileBytes":  94607,
+                      "allCaptured":  true
+                  }
+              ]
+}
